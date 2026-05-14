@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>Login</h2>
+
+        <form>
+            <label>Email:</label>
+            <input type="email" placeholder="Digite seu email">
+
+            <label>Senha:</label>
+            <input type="password" placeholder="Digite sua senha">
+
+            <button type="submit">Entrar</button>
+        </form>
+
+        <div class="links">
+            <a href="registro.html">Registro</a>
+            <a href="redefinirsenha.html">Redefinir senha</a>
+        </div>
+    </div>
+
+</body>
+</html>
+
+
+
+<style>
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #4f46e5, #9333ea);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Card central */
+.container {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 20px;
+    width: 320px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Título */
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Inputs */
+input {
+    width: 100%;
+    padding: 12px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    outline: none;
+    box-sizing: border-box;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #7c3aed;
+    box-shadow: 0 0 5px rgba(124, 58, 237, 0.5);
+}
+
+/* Botão */
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #7c3aed;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #5b21b6;
+}
+
+/* Links */
+.links {
+    margin-top: 15px;
+    text-align: center;
+}
+
+.links a {
+    display: block;
+    color: #7c3aed;
+    text-decoration: none;
+    margin-top: 5px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.links a:hover {
+    text-decoration: underline;
+}
+
+</style>
